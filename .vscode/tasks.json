@@ -181,7 +181,7 @@
 				"command": ".\\scripts\\code.bat"
 			},
 			"problemMatcher": []
-		},
+		cmd},
 		{
 			"type": "npm",
 			"script": "electron",
